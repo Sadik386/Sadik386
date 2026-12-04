@@ -58,6 +58,22 @@ I am a **Full-Stack & Backend Software Engineer** specializing in scalable API d
   <tbody>
     <tr>
       <td>
+        <b>🏢 Multi-Tenant Odoo 19 ERP & UAE POS</b><br/>
+        <small><i>Enterprise ERP, Financial Reporting & POS</i></small><br/>
+        <code>Odoo 19</code> <code>Python</code> <code>PostgreSQL</code> <code>XML</code>
+      </td>
+      <td>
+        • Multi-tenant Odoo 19 ERP platform serving multiple companies from a single instance.<br/>
+        • Financial reporting and UAE point-of-sale (POS) built on Odoo 19.<br/>
+        • <b>Stack:</b> Odoo 19, Python, PostgreSQL, XML.
+      </td>
+      <td>
+        <a href="https://sadikrahman.engineer/case-studies/odoo-19-multi-tenant-erp">📄 <b>Case Study</b></a><br/>
+        <a href="https://sadikrahman.engineer/">🌐 <b>Portfolio</b></a>
+      </td>
+    </tr>
+    <tr>
+      <td>
         <b>🛍️ Thelagari BD</b><br/>
         <small><i>Production E-Commerce Platform</i></small><br/>
         <code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Cloudinary</code>
